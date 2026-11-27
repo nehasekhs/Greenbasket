@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GreenBasket</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<h2>Products</h2>
+
+<div class="product">
+
+    <h3>Apples</h3>
+    <p>Price: ₹120</p>
+
+    <input type="number" id="appleQty" min="1" value="1">
+
+    <button onclick="addToCart('Apples',120,'appleQty')">
+        Add to Cart
+    </button>
+
+</div>
+
+<div class="product">
+
+    <h3>Bananas</h3>
+    <p>Price: ₹60</p>
+
+    <input type="number" id="bananaQty" min="1" value="1">
+
+    <button onclick="addToCart('Bananas',60,'bananaQty')">
+        Add to Cart
+    </button>
+
+</div>
+
+<div class="product">
+
+    <h3>Tomatoes</h3>
+    <p>Price: ₹40</p>
+
+    <input type="number" id="tomatoQty" min="1" value="1">
+
+    <button onclick="addToCart('Tomatoes',40,'tomatoQty')">
+        Add to Cart
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
